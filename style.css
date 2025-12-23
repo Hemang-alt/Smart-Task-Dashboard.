@@ -1,0 +1,62 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: antiquewhite;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.heading{
+    font: bold;
+    text-align: center;
+    margin-top: 20px;
+}
+.input-area{
+    text-align: center;
+    margin: 20px 0;
+}
+#userInput{
+    padding: 10px;
+    width: 250px;
+    border: 1px solid black;
+    border-radius: 5px;
+}
+button{
+    padding: 10px 20px;
+    background-color: #38bdf8;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+button:hover {
+    background-color: #0ea5e9; /* Darkens slightly when you touch it */
+}
+.list-container{
+    width: 300px;
+    margin: 0 auto; /* Centers the list on the page */
+}
+#taskList{
+    list-style: none; /* Removes the bullet points */
+    padding: 0;
+}
+#taskList li {
+    background-color: white;
+    border: 1px solid #ccc;
+    padding: 10px;
+    margin-top: 10px;
+    border-radius: 5px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+#taskList li button {
+    background-color: #ef4444; /* Red color */
+    padding: 5px 10px;
+    font-size: 12px;
+    margin-left: 10px;
+}
+#taskList li button:hover {
+    background-color: #b91c1c; /* Darker red on hover */
+}
